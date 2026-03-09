@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "375029810844",
+    "project_id": "fir-auth-800e2",
+    "storage_bucket": "fir-auth-800e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:375029810844:android:f57b34843e484173c40f59",
+        "android_client_info": {
+          "package_name": "com.example.firebase_flutter_auth"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "375029810844-ifca5j8mo4rm7apq86195h3ld0umts61.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBL25IfxrOmNpEJIRwMdvCJEJB4tgh4Z94"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "375029810844-ifca5j8mo4rm7apq86195h3ld0umts61.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "375029810844-r220oakh04d9l9f02i914hlr417ggvab.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.firebaseFlutterAuth"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
